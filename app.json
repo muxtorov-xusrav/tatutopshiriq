@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Kemalar olami",
+    "slug": "ships-info-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.amaliy.shipsinfo",
+      "adaptiveIcon": {
+        "backgroundColor": "#EAF4F8"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
